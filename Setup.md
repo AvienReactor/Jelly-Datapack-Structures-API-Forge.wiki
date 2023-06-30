@@ -1,8 +1,13 @@
-# aaa
+# Setting up KubeJS' Data Folder
 
-bonky
+# Designing and Saving your Structure
 
+# Creating the .json Files
 
-# poggers
+## Configured Structure Feature
 
-yes
+## Template Pool
+
+## Biome
+
+## Additions
