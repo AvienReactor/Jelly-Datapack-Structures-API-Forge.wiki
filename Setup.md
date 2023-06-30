@@ -6,13 +6,19 @@ Structure blocks are how you can define the bounds to any custom structure, and 
 
 The core vanilla 'Structure Block' in game should be placed on at least two corners of your structure, with one of them set to 'saving' and the other as 'corner'. 
 
+![image](https://github.com/AvienReactor/Forge-1.18.2/assets/40374852/1946f283-f19c-4b69-98f5-6385cdd37f87)
+
 Each structure block placed needs a matching name, for compatability you should absolutely NOT have matching names for separate structures. If you want the same structure for different dimensions, its best to clarify that in the .nbt name as shown below.
 
 Example: customstructures:structurenamehere_dimension
 
 Clicking 'Detect' will automatically scan the bounds of your structure.
 
+![image](https://github.com/AvienReactor/Forge-1.18.2/assets/40374852/50fc9d82-c347-4f36-a186-2ca9da25b676)
+
 Once you have the names set for both and have detected the structure, you can now click 'SAVE' on the saving structure block.
+
+![image](https://github.com/AvienReactor/Forge-1.18.2/assets/40374852/85785f09-7d0a-4b8f-9cc9-9cfbb4188706)
 
 Note: You can fine tune the borders of your structures with the Structure Void Block. If you want to mass edit add these I suggest a mod such as WorldEdit. If you want a more in depth explanation of Minecraft's Structure blocks, here is a great [Tutorial]()
 
