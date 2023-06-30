@@ -66,7 +66,7 @@ After creating the folder with the valid name of your choosing, you will want to
 
 ![image](https://github.com/AvienReactor/Forge-1.18.2/assets/40374852/fc7522bf-748f-4783-a7d4-d2938142855c)
 
-**Note:** Why put 'ad' in front of the file name?_ Its needed by the mod to read which file type is which, if you don't put ad_ in the beginning of the file name, the mod will not read the additional modifiers and will not use the file.
+**Note:** Why put 'ad_' in front of the file name? Its needed by the mod to read which file type is which, if you don't put ad_ in the beginning of the file name, the mod will not read the additional modifiers and will not use the file.
 
 Open up the new .json file and replace any pre existing code with:
 
