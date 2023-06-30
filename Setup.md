@@ -14,7 +14,7 @@ Example: customstructures:structurenamehere_dimension
 
 Clicking 'Detect' in the structure block set to 'save mode' will automatically scan the bounds of your structure.
 
-![image](https://github.com/AvienReactor/Forge-1.18.2/assets/40374852/50fc9d82-c347-4f36-a186-2ca9da25b676)
+![image](https://github.com/AvienReactor/Forge-1.18.2/assets/40374852/d25f1783-8604-4e1a-a3f7-0bcf46622880)
 
 Once you have the names set for both and have detected the structure, you can now click 'SAVE' on the saving structure block.
 
