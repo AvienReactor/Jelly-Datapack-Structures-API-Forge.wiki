@@ -84,4 +84,10 @@ You can then modify these values as you wish and save.
 
 Note: You can alternatively create a .json file by creating a new text file and changing the extension at the end from .txt to .json
 
+### Additional Parameters and what they do
+
+| Parameter Name |
+| ------ |
+| min_y |
+| max_y |
 
