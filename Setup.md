@@ -52,6 +52,9 @@ Within the 'strucmod' folder, create a new folder called ''
 
 ## Additions
 
+**What are Additions?**
+Additions are an optional file with this mod that allows you to further modify the structure generator's parameters. It is not required for the mod to generate your structure.
+
 Within the 'strucmod' folder, create a new folder called 'additions'
 
 Inside this new folder, you'll want to make a new folder dependent on the dimension your structure spawns in. The list below contains all currently supported dimensions for vanilla and mods, and will be updated accordingly in the future:
