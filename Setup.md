@@ -32,12 +32,51 @@ Open your modpack's instance folder and locate the folder called 'kubejs', withi
 
 ![image of data folder](https://cdn.discordapp.com/attachments/1124464895174389893/1124464968239165570/image.png)
 
+This folder behaves identical to if you were setting up a data pack the vanilla way, but skips a few steps automatically for you.
+
 # Creating the .json Files
+
+Within the Data foldler in KubeJS, create a new folder (case sensitive) labeled 'strucmod'.
 
 ## Configured Structure Feature
 
+Within the 'strucmod' folder, create a new folder called 'worldgen'
+
 ## Template Pool
+
+Within the 'strucmod' folder, create a new folder called ''
 
 ## Biome
 
+Within the 'strucmod' folder, create a new folder called ''
+
 ## Additions
+
+Within the 'strucmod' folder, create a new folder called 'additions'
+
+Inside this new folder, you'll want to make a new folder dependent on the dimension your structure spawns in. The list below contains all currently supported dimensions for vanilla and mods, and will be updated accordingly in the future:
+
+| Valid Names |
+| ------ |
+| overworld |
+| nether |
+| undergarden |
+
+After creating the folder with the valid name of your choosing, you will want to create a new .json file within it named: ad_yourstructurename
+
+![image](https://github.com/AvienReactor/Forge-1.18.2/assets/40374852/fc7522bf-748f-4783-a7d4-d2938142855c)
+
+Open up the new .json file and replace any pre existing code with:
+
+```
+{
+   "min_y": 0,
+   "max_y": 100
+}
+```
+
+You can then modify these values as you wish and save.
+
+Note: You can alternatively create a .json file by creating a new text file and changing the extension at the end from .txt to .json
+
+
