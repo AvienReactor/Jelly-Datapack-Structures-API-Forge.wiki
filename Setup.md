@@ -50,7 +50,43 @@ Now open up the worldgen folder and create three more folders: configured_struct
 
 ## Configured Structure Feature
 
+The Configured Structure Feature scripts handle reading biomes, size of your structures (useful for jigsaw configurations), choosing what mobs spawn in your structure (if any) and the dimension it will spawn in.
 
+All .json files in this folder will have cs_ in the beginning of their name. While this is not a hard requirement, it is strongly recommended to prevent confusion later down the line.
+
+Create a new .json file within this folder labeled: cs_yourstructurename.json
+
+Open up the new .json file and replace any pre existing code with:
+
+```
+{
+  "type": "strucmod:nether",
+  "config": {
+    "start_pool": "strucmod:tp_yourstructurename",
+    "size": 1
+  },
+  "biomes": "#strucmod:has_structure/b_yourstructurename",
+  "adapt_noise": true,
+  "spawn_overrides": {}
+}
+```
+
+A few things to go over with this script above, the "type" section is custom behaviors that handle structure generation, you must change this to the correct generation type for the dimension of your choosing. The available generation types are listed below. Only replace the name after 'strucmod:'.
+
+| Structure Types |
+| ------ |
+| overworld |
+| nether |
+| undergarden |
+
+**Start Pool and Biomes**
+The start_pool section is handled by the temple pool while biomes is handled by the biomes section. When replacing these file names, be sure to only replace the yourstructurename region.
+
+**Adapt Noise**
+This is a simple boolean that if set to true, will try to naturally create terrain around your structure, if you have a floating structure and dont want extra terrain, set this to false.
+
+**What about Spawn_Overrides?**
+Spawn overrides is where you can dictate minecraft's mob spawning to spawn certain mobs of your choosing naturally within your structure, this can be left blank as shown in the example above if you do not want any.
 
 ## Template Pool
 
