@@ -6,17 +6,17 @@ Structure blocks are how you can define the bounds to any custom structure, and 
 
 The core vanilla 'Structure Block' in game should be placed on at least two corners of your structure, with one of them set to 'saving' and the other as 'corner'. 
 
-Each structure block placed needs a matching name,
+Each structure block placed needs a matching name, for compatability you should absolutely NOT have matching names for separate structures. If you want the same structure for different dimensions, its best to clarify that in the .nbt name as shown below.
 
-Example: structure_name_here
+Example: customstructures:structurenamehere_dimension
 
 Clicking 'Detect' will automatically scan the bounds of your structure.
 
-Once you have the names set for both and have detected the structure, you can now click 'Save' on the saving structure block.
+Once you have the names set for both and have detected the structure, you can now click 'SAVE' on the saving structure block.
 
 Note: You can fine tune the borders of your structures with the Structure Void Block. If you want to mass edit add these I suggest a mod such as WorldEdit. If you want a more in depth explanation of Minecraft's Structure blocks, here is a great [Tutorial]()
 
-Once you have saved your structure, its .nbt file will appear in your world save located with the path of **saves/worldname/generated/**. Keep this folder open as you will need it for the next part.
+Once you have saved your structure, its .nbt file will appear in your world save located with the path of **saves/worldname/generated/customstructures/structures/**. Keep this folder open as you will need it for the next part.
 
 # Setting up KubeJS' Data Folder
 
@@ -24,7 +24,7 @@ Once you've installed the mod, KubeJS will install as a dependency. We will be u
 
 Open your modpack's instance folder and locate the folder called 'kubejs', within that will be many others, including one labeled 'data'.
 
-![image of data folder]()
+![image of data folder](https://cdn.discordapp.com/attachments/1124464895174389893/1124464968239165570/image.png)
 
 # Creating the .json Files
 
