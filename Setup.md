@@ -34,21 +34,28 @@ Open your modpack's instance folder and locate the folder called 'kubejs', withi
 
 This folder behaves identical to if you were setting up a data pack the vanilla way, but skips a few steps automatically for you.
 
-# Creating the .json Files
+# Creating the .json Files and Folders
 
 Within the Data foldler in KubeJS, create a new folder (case sensitive) labeled 'strucmod'.
 
+Now inside the strucmod folder create four more folders with these names: additions, worldgen, tags, structures
+
+![image](https://github.com/AvienReactor/Forge-1.18.2/assets/40374852/080f4dc0-ed62-49d6-a94a-fc889ce1c0da)
+
+Now open up the worldgen folder and create three more folders: configured_structure_feature, structure_set, template_pool
+
+![image](https://github.com/AvienReactor/Forge-1.18.2/assets/40374852/54659299-97d5-4bbf-9464-46ef3c22d348)
+
+
 ## Configured Structure Feature
 
-Within the 'strucmod' folder, create a new folder called 'worldgen'
+
 
 ## Template Pool
 
-Within the 'strucmod' folder, create a new folder called ''
 
 ## Biome
 
-Within the 'strucmod' folder, create a new folder called ''
 
 ## Additions
 
