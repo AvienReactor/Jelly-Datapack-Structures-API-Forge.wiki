@@ -14,9 +14,9 @@ Clicking 'Detect' will automatically scan the bounds of your structure.
 
 Once you have the names set for both and have detected the structure, you can now click 'Save' on the saving structure block.
 
-Note: You can fine tune the borders of your structures with the Structure Void Block. If you want to mass edit add these I suggest a mod such as WorldEdit.
+Note: You can fine tune the borders of your structures with the Structure Void Block. If you want to mass edit add these I suggest a mod such as WorldEdit. If you want a more in depth explanation of Minecraft's Structure blocks, here is a great [Tutorial]()
 
-If you want a more in depth explanation of Minecraft's Structure blocks, here is a great [Tutorial]()
+Once you have saved your structure, its .nbt file will appear in your world save located with the path of **saves/worldname/generated/**. Keep this folder open as you will need it for the next part.
 
 # Setting up KubeJS' Data Folder
 
