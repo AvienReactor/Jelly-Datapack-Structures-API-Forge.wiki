@@ -44,6 +44,9 @@ Now open up the worldgen folder and create three more folders: configured_struct
 
 ![image](https://github.com/AvienReactor/Forge-1.18.2/assets/40374852/54659299-97d5-4bbf-9464-46ef3c22d348)
 
+Now head over to the tags folder, and inside it create another worldgen folder. Then within that folder add one more called biome
+
+![image](https://github.com/AvienReactor/Forge-1.18.2/assets/40374852/1215ddbe-b7ab-469e-9bd5-56d6710569d5)
 
 # Creating the .json Files
 
@@ -89,9 +92,47 @@ This is a simple boolean that if set to true, will try to naturally create terra
 Spawn overrides is where you can dictate minecraft's mob spawning to spawn certain mobs of your choosing naturally within your structure, this can be left blank as shown in the example above if you do not want any.
 
 ## Template Pool
+Template Pool handles jigsaw structure creation and single structure creation, if your structure is a Jigsaw system, then you will need to create a new folder within the Template Pool folder with a name of your choosing.
+
+Example below shows a jigsaw folder, that would contain the json files for your jigsaw, which is next to a json file for a singular structure.
+
+![image](https://github.com/AvienReactor/Forge-1.18.2/assets/40374852/8ab7917a-30c4-4ee5-9a39-bc128e3ee0ff)
+
+**HARD REQUIREMENTS**
+
+It is not initially required to start this .json file with tp_ HOWEVER, if you end up also making use of the Addition system, then you MUST put tp_ before the file name. You really should be doing this anyways, its a good habit of organization.
+
 
 
 ## Biome
+
+Create a new folder within the biome folder called has_struture
+
+This folder will handle tagging what biomes you want your structure to spawn in.
+
+All .json files in this folder will have b_ in the beginning of their name. While this is not a hard requirement, it is strongly recommended to prevent confusion later down the line.
+
+Create a new .json file for your structure named: b_yourstructurename.json
+
+```
+{
+  "replace": false,
+
+  "_comment": " This biome tag can specify the biome directly. Or specify another biome tag by starting with # ",
+  "values": [
+    "minecraft:soul_sand_valley",
+    "minecraft:crimson_forest"
+  ]
+}
+```
+
+**Replace**
+Leave it as false.
+
+**Values**
+You can add biomes here for your structure, for modded biomes make sure to add the mod prefix (eg: undergarden: for the undergarden mod).
+
+Note: For this script, if the mod does not have support for a specific dimension mod, adding the biome will not make it spawn in the dimension as it still obviously requires the dimension support.
 
 
 ## Additions
