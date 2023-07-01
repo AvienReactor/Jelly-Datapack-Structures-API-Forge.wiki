@@ -85,6 +85,9 @@ A few things to go over with this script above, the "type" section is custom beh
 **Start Pool and Biomes**
 The start_pool section is handled by the temple pool while biomes is handled by the biomes section. When replacing these file names, be sure to only replace the yourstructurename region.
 
+**Size??**
+This section refers to how many parts/rooms of a Jigsaw structure can spawn away from its starting piece, if you are just generating a single structure, leave this as 1.
+
 **Adapt Noise**
 This is a simple boolean that if set to true, will try to naturally create terrain around your structure, if you have a floating structure and dont want extra terrain, set this to false.
 
@@ -147,7 +150,72 @@ Terrain Matching will have your structure adjust its shape to fit the terrain, u
 Keep it as is.
 
 ### Jigsaw Structures
+If you only plan on generating single piece structures, you can skip this section entirely.
 
+This section is a little more in depth, I strongly recommend referring to the tutorial linked in the structure blocks section for more information on how to use jigsaw blocks.
+
+First, create the .json script identical to the single structure format, however you will need to add multiple elements, which we will explain here.
+
+Example of the first structure script, that is the 'starting room' of the jigsaw:
+
+```
+{
+  "name": "strucmod:jigsawfoldername/yourjigsawstructurecore",
+  "fallback": "minecraft:empty",
+  "elements": [
+    {
+      "weight": 1,
+      "element": {
+        "location": "strucmod:yourstartingjigsawstructurepiece",
+        "processors": "minecraft:empty",
+        "projection": "rigid",
+        "element_type": "minecraft:single_pool_element"
+      }
+    }
+  ]
+}
+```
+
+You'll see the major difference is that the "name" region extends to the jigsaw folder then into itself.
+
+The "location" section in this version of the script must reference the starting .nbt piece of the jigsaw structure.
+
+For every building piece that your jigsaw will then begin randomly spawning, you will need a second .json file within the jigsaw folder like this:
+
+```
+{
+  "name": "strucmod:jigsawfoldername/yourjigsawstructurepool",
+  "fallback": "minecraft:empty",
+  "elements": [
+    {
+      "weight": 1,
+      "element": {
+        "location": "strucmod:yourstructurepartname",
+        "processors": "minecraft:empty",
+        "projection": "rigid",
+        "element_type": "minecraft:single_pool_element"
+      }
+    },
+    {
+      "weight": 1,
+      "element": {
+        "location": "strucmod:yourstructurepartname",
+        "processors": "minecraft:empty",
+        "projection": "rigid",
+        "element_type": "minecraft:single_pool_element"
+      }
+    }
+  ]
+}
+```
+
+In this section you will see the "name" region now calls for its own script again, I reccomend you seperate both scripts with 'core' and 'pool' at the end of their names since each one calls on themselves in their own "name" regions respectively.
+
+The "elements" region handles every single new .nbt of your jigsaw structure you have saved, for each new part you will need to make a new section and make sure that each part has its own unique "location" which is the name of your .nbt jigsaw part (you should have been doing this if you were saving unique jigsaw structure parts in game already).
+
+You can assign each element of each structure their own spawn chance weight, and any processors that determine the makeup of block creation (leave empty or if you want to use this, again refer to later section on processors).
+
+When the structure is generated with the core file, the mod will call upon the pool file to randomly generate your structure based on all available elements, and how many rooms (size) were set in the core file.
 
 ## Biome
 
