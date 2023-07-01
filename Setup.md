@@ -419,4 +419,6 @@ Note: You can alternatively create a .json file by creating a new text file and 
 
 Once you have set up all the .json files correctly, and have stored your .nbt in the structures folder that should be it! You may now load up the game and create a new world, and enter the dimension you chose to see how it turns out.
 
+You can locate your structure with /locate jellystructures:structurenamehere This will return a teleport command with a ~ y value, which is a general location of where you can find the structure, its best to enter spectator mode (/gamemode spectator) to have a good look around.
+
 From that point the rest is a lot of experimentation and tweaking to get the generation settings right.
