@@ -1,4 +1,4 @@
-# Welcome to the Forge-1.18.2 wiki!
+# Welcome to Jelly's Datapack Structures API wiki!
 
 This wiki will provide a simple and straightforward step-by-step process to adding your structures and how to modify their attributes for further fine tune adjustment.
 
