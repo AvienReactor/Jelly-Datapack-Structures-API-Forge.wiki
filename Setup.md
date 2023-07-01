@@ -139,7 +139,10 @@ Create a new .json file labeled: tp_yourstructurename
   ]
 }
 ```
-
+| ------ | ------ |
+| ------ | ------ |
+| ------ | ------ |
+| ------ | ------ |
 **name**
 
 This section is the name of the file itself, and is required to be the same name as the .json file itself or it will not work.
