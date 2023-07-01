@@ -415,3 +415,8 @@ Note: You can alternatively create a .json file by creating a new text file and 
 | min_y |
 | max_y |
 
+# Final Steps
+
+Once you have set up all the .json files correctly, and have stored your .nbt in the structures folder that should be it! You may now load up the game and create a new world, and enter the dimension you chose to see how it turns out.
+
+From that point the rest is a lot of experimentation and tweaking to get the generation settings right.
