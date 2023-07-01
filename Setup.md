@@ -52,7 +52,7 @@ Now head over to the tags folder, and inside it create another worldgen folder. 
 
 # Adding Saved Structures
 
-This part is simple, for Single Structures (single .nbt files) place them in the structures folder you created, for Jigsaw multi structure setups, refer to the jigsaw section later in this guide.
+This part is simple, for Single Structures (single .nbt files) place them in the structures folder you created, for Jigsaw multi structure setups, you will want to create a new folder in the structures folder and name it whatever you want, just remember the folder name as you will need to use it later.
 
 # Creating the .json Files
 
