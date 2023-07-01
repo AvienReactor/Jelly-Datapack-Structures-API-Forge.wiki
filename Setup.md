@@ -281,6 +281,44 @@ Additional values like "lit" only need to exist if the block state requires it.
 
 You should really only have to mess with the output and input names for the blocks and the probability.
 
+## Structure Set
+
+Structure sets handle the generation of your structure in the world using values like spacing, salt, and seperation.
+
+All .json files in this folder will have st_ in the beginning of their name. While this is not a hard requirement, it is strongly recommended to prevent confusion later down the line.
+
+You will want to create a new .json file named: st_yourstructurename
+
+```
+{
+  "structures": [
+    {
+      "structure": "strucmod:cs_yourstructurename",
+      "weight": 1
+    }
+  ],
+  "placement": {
+    "salt": 1694769837,
+    "spacing": 12,
+    "separation": 4,
+    "type": "minecraft:random_spread"
+  }
+}
+```
+
+**structure**
+You will want this section to reference your configured structure feature file.
+
+**salt**
+This is a unique seed for your structure, you do not want it to be the same as any other structure and you definitely do not want it to go above the 32-bit integer limit. (2,147,483,647) Count your numbers!
+
+**spacing and separation**
+Spacing: Roughly the average distance between chunks between the same structures.
+
+Separation: Minimum distance in chunks for the structure to spawn. Must always be smaller than Spacing.
+
+**type**
+Handles how generation is handled for placing objects, do not change this as this is really the only valid option.
 
 ## Biome
 
