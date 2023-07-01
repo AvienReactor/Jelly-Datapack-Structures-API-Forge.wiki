@@ -83,15 +83,19 @@ A few things to go over with this script above, the "type" section is custom beh
 | undergarden |
 
 **Start Pool and Biomes**
+
 The start_pool section is handled by the temple pool while biomes is handled by the biomes section. When replacing these file names, be sure to only replace the yourstructurename region.
 
 **Size??**
+
 This section refers to how many parts/rooms of a Jigsaw structure can spawn away from its starting piece, if you are just generating a single structure, leave this as 1.
 
 **Adapt Noise**
+
 This is a simple boolean that if set to true, will try to naturally create terrain around your structure, if you have a floating structure and dont want extra terrain, set this to false.
 
 **What about Spawn_Overrides?**
+
 Spawn overrides is where you can dictate minecraft's mob spawning to spawn certain mobs of your choosing naturally within your structure, this can be left blank as shown in the example above if you do not want any.
 
 ## Template Pool
@@ -128,18 +132,23 @@ Create a new .json file labeled: tp_yourstructurename
 ```
 
 **name**
+
 This section is the name of the file itself, and is required to be the same name as the .json file itself or it will not work.
 
 **fallback**
+
 This region is a 'fallback' in case the structure happens to fail, however this should be left untouched as the mod handles this differently.
 
 **location**
+
 This section refers to your physical .nbt file and you should put your structure name here while keeping the 'strucmod:' prefix.
 
 **processors**
+
 This is a section if you want to randomize blocks through code, this will be explained in a later section and is completely optional.
 
 **projection**
+
 This section refers to the behavior of how the structure will spawn, there are only two options which are "rigid" or "terrain_matching".
 
 Rigid will have your structure spawn regardless of terrain matching, and is typically the one you want to leave it on.
@@ -147,6 +156,7 @@ Rigid will have your structure spawn regardless of terrain matching, and is typi
 Terrain Matching will have your structure adjust its shape to fit the terrain, used for things like paths in minecraft villages.
 
 **element_type**
+
 Keep it as is.
 
 ### Jigsaw Structures
@@ -307,17 +317,21 @@ You will want to create a new .json file named: st_yourstructurename
 ```
 
 **structure**
+
 You will want this section to reference your configured structure feature file.
 
 **salt**
+
 This is a unique seed for your structure, you do not want it to be the same as any other structure and you definitely do not want it to go above the 32-bit integer limit. (2,147,483,647) Count your numbers!
 
 **spacing and separation**
+
 Spacing: Roughly the average distance between chunks between the same structures.
 
 Separation: Minimum distance in chunks for the structure to spawn. Must always be smaller than Spacing.
 
 **type**
+
 Handles how generation is handled for placing objects, do not change this as this is really the only valid option.
 
 ## Biome
@@ -343,9 +357,11 @@ Create a new .json file for your structure named: b_yourstructurename.json
 ```
 
 **Replace**
+
 Leave it as false.
 
 **Values**
+
 You can add biomes here for your structure, for modded biomes make sure to add the mod prefix (eg: undergarden: for the undergarden mod).
 
 Note: For this script, if the mod does not have support for a specific dimension mod, adding the biome will not make it spawn in the dimension as it still obviously requires the dimension support.
@@ -354,6 +370,7 @@ Note: For this script, if the mod does not have support for a specific dimension
 ## Additions (Optional)
 
 **What are Additions?**
+
 Additions are an optional file with this mod that allows you to further modify the structure generator's parameters. It is not required for the mod to generate your structure.
 
 Within the 'strucmod' folder, create a new folder called 'additions'
