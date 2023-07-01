@@ -14,9 +14,9 @@ Note only dimensions explicitly marked as 'Supported' will be registered in the 
 
 Below is a list of Dimensions that are currently supported or in development with this mod:
 
-| Dimension | Mod | State |
-| ------ | ------ | ------ |
+| Dimension | Mod | State | Added in Version |
+| ------ | ------ | ------ | ------ |
 | Overworld | Vanilla | In Progress |
-| Nether | Vanilla | Supported |
+| Nether | Vanilla | Supported | v1.0.1 | 
 | End | Vanilla | In Progress |
-| Undergarden | The Undergarden | In Progress |
+| Undergarden | The Undergarden | Supported | v1.0.2 |
