@@ -82,7 +82,7 @@ Open up the new .json file and replace any pre existing code with:
 
 A few things to go over with this script above, the "type" section is what handles structure generation, this is set up for you by default and does not need to be changed.
 
-| Dimension Generation Type | Extra Notes |
+| Structure Generation Type | Extra Notes |
 | ------ | ------ |
 | jellystructures:universal | The generation type for the mod. This type is able to be used across any dimension modded or otherwise, how you actually select which dimension your structure spawns in is handled in the "Biomes" section. |
 
