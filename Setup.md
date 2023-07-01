@@ -65,6 +65,8 @@ All .json files in this folder will have cs_ in the beginning of their name. Whi
 
 Create a new .json file within this folder labeled: cs_yourstructurename.json
 
+Note: You can alternatively create a .json file by creating a new text file and changing the extension at the end from .txt to .json
+
 Open up the new .json file and replace any pre existing code with:
 
 ```
@@ -358,8 +360,6 @@ Open up the new .json file and replace any pre existing code with:
 ```
 
 You can then modify these values as you wish and save.
-
-Note: You can alternatively create a .json file by creating a new text file and changing the extension at the end from .txt to .json
 
 ### Additional Parameters and what they do
 
