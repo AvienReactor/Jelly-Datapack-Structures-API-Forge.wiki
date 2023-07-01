@@ -382,3 +382,5 @@ You can locate your structure with /locate jellystructures:structurenamehere Thi
 From that point the rest is a lot of experimentation and tweaking to get the generation settings right.
 
 If you want to add systems like Loot Generation, this guide does not cover that, but there are plenty that go over it in detail.
+
+![image](https://github.com/AvienReactor/Jelly-Datapack-Structures-API-Forge/assets/40374852/b5ae889b-5da1-4fd2-872d-de12d8962436)
