@@ -85,7 +85,7 @@ A few things to go over with this script above, the "type" section is what handl
 | Structure Generation Type | Extra Notes |
 | ------ | ------ |
 | jellystructures:universal | The generation type for the mod. This type is able to be used across any dimension modded or otherwise, how you actually select which dimension your structure spawns in is handled in the "Biomes" section. |
-| minecraft:village | Minecraft's default generation type. This type ONLY generates structures on the surface of roof-less dimensions. You can achieve a similar effect with our mod but this is here as a fallback for those who do not want to tweak alot of values. Note our mod does not support this function. |
+| minecraft:village | Minecraft's default generation type. This type ONLY generates structures on the surface of roof-less dimensions. You can achieve a similar effect with our mod but this is here as a fallback for those who do not want to tweak alot of values. Note our mod does not support modification of this function but can still make use of it. |
 
 | Parameter | Description |
 | ------ | ------ |
