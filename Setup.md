@@ -104,6 +104,8 @@ Example below shows a jigsaw folder, that would contain the json files for your 
 
 ![image](https://github.com/AvienReactor/Forge-1.18.2/assets/40374852/8ab7917a-30c4-4ee5-9a39-bc128e3ee0ff)
 
+If you are creating a folder for a Jigsaw structure, do not add any of the .json file function names (eg: tp_)
+
 **HARD REQUIREMENTS**
 
 It is not initially required to start this .json file with tp_ HOWEVER, if you end up also making use of the Addition system, then you MUST put tp_ before the file name. You really should be doing this anyways, its a good habit of organization.
