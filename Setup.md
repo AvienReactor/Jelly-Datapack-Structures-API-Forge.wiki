@@ -69,7 +69,7 @@ Open up the new .json file and replace any pre existing code with:
 
 ```
 {
-  "type": "jellystructures:nether",
+  "type": "jellystructures:dimension",
   "config": {
     "start_pool": "jellystructures:tp_yourstructurename",
     "size": 1
@@ -87,6 +87,8 @@ A few things to go over with this script above, the "type" section is custom beh
 | nether |
 
 This list will expand as we add support for other dimensions and mods.
+
+If you want surface generation for the overworld (or any dimension that has no roof) that isn't in the sky, or in caves, use the games default 'minecraft:village' type, replacing 'jellystructures:dimension' entirely.
 
 **Start Pool and Biomes**
 
