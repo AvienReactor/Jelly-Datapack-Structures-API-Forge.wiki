@@ -142,7 +142,7 @@ Create a new .json file labeled: tp_yourstructurename
 | element_type | Keep it as is. |
 
 
-### Jigsaw Structures (Broken in v1.1.1 Fix for v1.1.2 coming soon)
+### Jigsaw Structures (Broken in v1.1.1 Fixed in v1.1.2, update coming soon.)
 If you only plan on generating single piece structures, you can skip this section entirely.
 
 This section is a little more in depth, I strongly recommend referring to the tutorial linked in the structure blocks section for more information on how to use jigsaw blocks.
