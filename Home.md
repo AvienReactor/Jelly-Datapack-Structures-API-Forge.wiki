@@ -10,7 +10,7 @@ If you would like structure generation support for a dimension that we do not cu
 
 ## Supported Dimensions
 
-Below is a list of Dimensions that are currently supported with this mod:
+Below is a list of Dimensions that are currently supported or in development with this mod:
 
 | Dimension | Mod | State |
 | ------ | ------ | ------ |
