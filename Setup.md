@@ -69,7 +69,7 @@ Open up the new .json file and replace any pre existing code with:
 
 ```
 {
-  "type": "jellystructures:dimension",
+  "type": "jellystructures:universal",
   "config": {
     "start_pool": "jellystructures:tp_yourstructurename",
     "size": 1
@@ -80,17 +80,11 @@ Open up the new .json file and replace any pre existing code with:
 }
 ```
 
-A few things to go over with this script above, the "type" section is custom behaviors that handle structure generation, you must change this to the correct generation type for the dimension of your choosing. The available generation types are listed below. 
+A few things to go over with this script above, the "type" section is what handles structure generation, this is set up for you by default and does not need to be changed.
 
-**NOTE**: Only use the correct dimension type for the dimension you are spawning your structure in!
-
-| Dimension Generation Types | Extra Notes |
+| Dimension Generation Type | Extra Notes |
 | ------ | ------ |
-| minecraft:village | Vanilla generation type, will only place structures on the surface of the overworld. Using this one is not supported by our mod's additional functionality! | 
-| jellystructures:nether | 
-| jellystructures:undergarden |
-
-This list will expand as we add support for other dimensions and mods.
+| jellystructures:universal | The generation type for the mod. This type is able to be used across any dimension modded or otherwise, how you actually select which dimension your structure spawns in is handled in the "Biomes" section. |
 
 | Parameter | Description |
 | ------ | ------ |
@@ -308,6 +302,8 @@ You will want to create a new .json file named: st_yourstructurename
 
 ## Biome
 
+Biomes are what handle what dimensions and biomes your structure will be spawning in. If you want your structure to spawn across multiple dimensions, you simply add the biomes from that dimension and the mod will do the rest.
+
 Create a new folder within the biome folder called has_structure.
 
 This folder will handle tagging what biomes you want your structure to spawn in.
@@ -332,8 +328,6 @@ Create a new .json file for your structure named: b_yourstructurename.json
 | replace | Leave as False |
 | values | You can add biomes here for your structure, for modded biomes make sure to add the mod prefix (eg: undergarden: for the undergarden mod). | 
 
-Note: For this script, if the mod does not have support for a specific dimension mod, adding the biome will not make it spawn in the dimension as it still obviously requires the dimension support.
-
 
 ## Additions (Optional) 
 
@@ -343,13 +337,7 @@ Additions are an optional file with this mod that allows you to further modify t
 
 Within the 'jellystructures' folder, create a new folder called 'additions'
 
-Inside this new folder, you'll want to make a new folder dependent on the dimension your structure spawns in. The list below contains all currently supported dimensions for vanilla and mods, and will be updated accordingly in the future:
-
-| Valid Names |
-| ------ |
-| overworld |
-| nether |
-| undergarden |
+Inside this new folder, you'll want to make a new folder dependent on the dimension your structure spawns in. While this is not inherently required, it is recommended for organization. (eg: overworld for structures that spawn in the overworld).
 
 After creating the folder with the valid name of your choosing, you will want to create a new .json file within it named: ad_yourstructurename
 
