@@ -80,7 +80,10 @@ Open up the new .json file and replace any pre existing code with:
 }
 ```
 
-A few things to go over with this script above, the "type" section is custom behaviors that handle structure generation, you must change this to the correct generation type for the dimension of your choosing. The available generation types are listed below.
+A few things to go over with this script above, the "type" section is custom behaviors that handle structure generation, you must change this to the correct generation type for the dimension of your choosing. The available generation types are listed below. 
+
+**NOTE**: Only use the correct dimension type for the dimension you are spawning your structure in!
+
 | Dimension Generation Types | Extra Notes |
 | ------ | ------ |
 | minecraft:village | Vanilla generation type, will only place structures on the surface of the overworld. Using this one is not supported by our mod's additional functionality! | 
