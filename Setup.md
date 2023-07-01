@@ -82,7 +82,7 @@ Open up the new .json file and replace any pre existing code with:
 
 A few things to go over with this script above, the "type" section is custom behaviors that handle structure generation, you must change this to the correct generation type for the dimension of your choosing. The available generation types are listed below. Only replace the name after 'jellystructures:'.
 
-| Structure Types |
+| Dimension Generation Types |
 | ------ |
 | nether |
 | undergarden |
@@ -91,21 +91,13 @@ This list will expand as we add support for other dimensions and mods.
 
 If you want surface generation for the overworld (or any dimension that has no roof) that isn't in the sky, or in caves, use the games default 'minecraft:village' type, replacing 'jellystructures:dimension' entirely.
 
-**Start Pool and Biomes**
-
-The start_pool section is handled by the temple pool while biomes is handled by the biomes section. When replacing these file names, be sure to only replace the yourstructurename region.
-
-**Size??**
-
-This section refers to how many parts/rooms of a Jigsaw structure can spawn away from its starting piece, if you are just generating a single structure, leave this as 1.
-
-**Adapt Noise**
-
-This is a simple boolean that if set to true, will try to naturally create terrain around your structure, if you have a floating structure and dont want extra terrain, set this to false.
-
-**What about Spawn_Overrides?**
-
-Spawn overrides is where you can dictate minecraft's mob spawning to spawn certain mobs of your choosing naturally within your structure, this can be left blank as shown in the example above if you do not want any.
+| Parameter | Description |
+| ------ | ------ |
+| start_pool | The start_pool section is handled by the temple pool. |
+| biomes | Biomes is handled by the biomes section. |
+| size | This section refers to how many parts/rooms of a Jigsaw structure can spawn away from its starting piece, if you are just generating a single structure, leave this as 1. |
+| adapt_noise | This is a simple boolean that if set to true, will try to naturally create terrain around your structure, if you have a floating structure and dont want extra terrain, set this to false. |
+| spawn_overrides | Spawn overrides is where you can dictate minecraft's mob spawning to spawn certain mobs of your choosing naturally within your structure, this can be left blank as shown in the example above if you do not want any. |
 
 ## Template Pool
 Template Pool handles jigsaw structure creation and single structure creation, if your structure is a Jigsaw system, then you will need to create a new folder within the Template Pool folder with a name of your choosing.
