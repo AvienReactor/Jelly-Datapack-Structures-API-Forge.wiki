@@ -50,6 +50,10 @@ Now head over to the tags folder, and inside it create another worldgen folder. 
 
 ![image](https://github.com/AvienReactor/Forge-1.18.2/assets/40374852/1215ddbe-b7ab-469e-9bd5-56d6710569d5)
 
+# Adding Saved Structures
+
+This part is simple, for Single Structures (single .nbt files) place them in the structures folder you created, for Jigsaw multi structure setups, refer to the jigsaw section later in this guide.
+
 # Creating the .json Files
 
 
