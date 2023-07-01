@@ -36,9 +36,9 @@ Open your modpack's instance folder and locate the folder called 'kubejs', withi
 
 This folder behaves identical to if you were setting up a data pack the vanilla way, but skips a few steps automatically for you.
 
-Within the data folder in KubeJS, create a new folder (case sensitive) labeled 'strucmod'.
+Within the data folder in KubeJS, create a new folder (case sensitive) labeled 'jellystructures'.
 
-Now inside the strucmod folder create four more folders with these names: additions, worldgen, tags, structures
+Now inside the jellystructures folder create four more folders with these names: additions, worldgen, tags, structures
 
 ![image](https://github.com/AvienReactor/Forge-1.18.2/assets/40374852/080f4dc0-ed62-49d6-a94a-fc889ce1c0da)
 
@@ -65,18 +65,18 @@ Open up the new .json file and replace any pre existing code with:
 
 ```
 {
-  "type": "strucmod:nether",
+  "type": "jellystructures:nether",
   "config": {
-    "start_pool": "strucmod:tp_yourstructurename",
+    "start_pool": "jellystructures:tp_yourstructurename",
     "size": 1
   },
-  "biomes": "#strucmod:has_structure/b_yourstructurename",
+  "biomes": "#jellystructures:has_structure/b_yourstructurename",
   "adapt_noise": true,
   "spawn_overrides": {}
 }
 ```
 
-A few things to go over with this script above, the "type" section is custom behaviors that handle structure generation, you must change this to the correct generation type for the dimension of your choosing. The available generation types are listed below. Only replace the name after 'strucmod:'.
+A few things to go over with this script above, the "type" section is custom behaviors that handle structure generation, you must change this to the correct generation type for the dimension of your choosing. The available generation types are listed below. Only replace the name after 'jellystructures:'.
 
 | Structure Types |
 | ------ |
@@ -117,13 +117,13 @@ Create a new .json file labeled: tp_yourstructurename
 
 ```
 {
-  "name": "strucmod:tp_yourstructurename",
+  "name": "jellystructures:tp_yourstructurename",
   "fallback": "minecraft:empty",
   "elements": [
     {
       "weight": 1,
       "element": {
-        "location": "strucmod:yourstructurename",
+        "location": "jellystructures:yourstructurename",
         "processors": "minecraft:empty",
         "projection": "rigid",
         "element_type": "minecraft:single_pool_element"
@@ -143,7 +143,7 @@ This region is a 'fallback' in case the structure happens to fail, however this 
 
 **location**
 
-This section refers to your physical .nbt file and you should put your structure name here while keeping the 'strucmod:' prefix.
+This section refers to your physical .nbt file and you should put your structure name here while keeping the 'jellystructures:' prefix.
 
 **processors**
 
@@ -172,13 +172,13 @@ Example of the first structure script, that is the 'starting room' of the jigsaw
 
 ```
 {
-  "name": "strucmod:jigsawfoldername/yourjigsawstructurecore",
+  "name": "jellystructures:jigsawfoldername/yourjigsawstructurecore",
   "fallback": "minecraft:empty",
   "elements": [
     {
       "weight": 1,
       "element": {
-        "location": "strucmod:yourstartingjigsawstructurepiece",
+        "location": "jellystructures:yourstartingjigsawstructurepiece",
         "processors": "minecraft:empty",
         "projection": "rigid",
         "element_type": "minecraft:single_pool_element"
@@ -196,13 +196,13 @@ For every building piece that your jigsaw will then begin randomly spawning, you
 
 ```
 {
-  "name": "strucmod:jigsawfoldername/yourjigsawstructurepool",
+  "name": "jellystructures:jigsawfoldername/yourjigsawstructurepool",
   "fallback": "minecraft:empty",
   "elements": [
     {
       "weight": 1,
       "element": {
-        "location": "strucmod:yourstructurepartname",
+        "location": "jellystructures:yourstructurepartname",
         "processors": "minecraft:empty",
         "projection": "rigid",
         "element_type": "minecraft:single_pool_element"
@@ -211,7 +211,7 @@ For every building piece that your jigsaw will then begin randomly spawning, you
     {
       "weight": 1,
       "element": {
-        "location": "strucmod:yourstructurepartname",
+        "location": "jellystructures:yourstructurepartname",
         "processors": "minecraft:empty",
         "projection": "rigid",
         "element_type": "minecraft:single_pool_element"
@@ -233,7 +233,7 @@ When the structure is generated with the core file, the mod will call upon the p
 
 This section shall explain how to utilize processors to randomize block placement within your custom structures for both single and jigsaw configurations.
 
-First create a new folder in strucmod/worldgen called processor_list
+First create a new folder in jellystructures/worldgen called processor_list
 
 ![image](https://github.com/AvienReactor/Forge-1.18.2/assets/40374852/83047b42-664d-4695-8ea0-6dd22b8bcae1)
 
@@ -305,7 +305,7 @@ You will want to create a new .json file named: st_yourstructurename
 {
   "structures": [
     {
-      "structure": "strucmod:cs_yourstructurename",
+      "structure": "jellystructures:cs_yourstructurename",
       "weight": 1
     }
   ],
@@ -375,7 +375,7 @@ Note: For this script, if the mod does not have support for a specific dimension
 
 Additions are an optional file with this mod that allows you to further modify the structure generator's parameters. It is not required for the mod to generate your structure.
 
-Within the 'strucmod' folder, create a new folder called 'additions'
+Within the 'jellystructures' folder, create a new folder called 'additions'
 
 Inside this new folder, you'll want to make a new folder dependent on the dimension your structure spawns in. The list below contains all currently supported dimensions for vanilla and mods, and will be updated accordingly in the future:
 
