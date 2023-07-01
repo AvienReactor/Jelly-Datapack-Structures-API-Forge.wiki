@@ -84,9 +84,9 @@ A few things to go over with this script above, the "type" section is custom beh
 
 | Structure Types |
 | ------ |
-| overworld |
 | nether |
-| undergarden |
+
+This list will expand as support for other dimensions and mods does.
 
 **Start Pool and Biomes**
 
