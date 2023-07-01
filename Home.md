@@ -7,3 +7,14 @@ This is similar to the normal way you would create a vanilla structure data pack
 ## Note on Feature Requests
 
 If you would like structure generation support for a dimension that we do not currently have, or any other small features that you would like us to look into implementing, please file a feature request on the Issues page. Always check if your request might have already been asked!
+
+## Supported Dimensions
+
+Below is a list of Dimensions that are currently supported with this mod:
+
+| Dimension | Mod | State |
+| ------ | ------ | ------ |
+| Overworld | Vanilla | Supported |
+| Nether | Vanilla | Supported |
+| End | Vanilla | In Progress |
+| Undergarden | The Undergarden | Supported |
