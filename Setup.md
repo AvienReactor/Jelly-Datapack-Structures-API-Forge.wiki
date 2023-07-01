@@ -413,8 +413,8 @@ Note: You can alternatively create a .json file by creating a new text file and 
 
 ### Additional Parameters and what they do
 
-| Parameter Name |
-| ------ |
+| Parameter Name | Description |
+| ------ | ------ |
 | min_y |
 | max_y |
 
