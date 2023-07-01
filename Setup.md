@@ -103,6 +103,51 @@ Example below shows a jigsaw folder, that would contain the json files for your 
 It is not initially required to start this .json file with tp_ HOWEVER, if you end up also making use of the Addition system, then you MUST put tp_ before the file name. You really should be doing this anyways, its a good habit of organization.
 
 
+### For Single Structures
+Create a new .json file labeled: tp_yourstructurename
+
+```
+{
+  "name": "strucmod:tp_yourstructurename",
+  "fallback": "minecraft:empty",
+  "elements": [
+    {
+      "weight": 1,
+      "element": {
+        "location": "strucmod:yourstructurename",
+        "processors": "minecraft:empty",
+        "projection": "rigid",
+        "element_type": "minecraft:single_pool_element"
+      }
+    }
+  ]
+}
+```
+
+**name**
+This section is the name of the file itself, and is required to be the same name as the .json file itself or it will not work.
+
+**fallback**
+This region is a 'fallback' in case the structure happens to fail, however this should be left untouched as the mod handles this differently.
+
+**location**
+This section refers to your physical .nbt file and you should put your structure name here while keeping the 'strucmod:' prefix.
+
+**processors**
+This is a section if you want to randomize blocks through code, this will be explained in a later section.
+
+**projection**
+This section refers to the behavior of how the structure will spawn, there are only two options which are "rigid" or "terrain_matching".
+
+Rigid will have your structure spawn regardless of terrain matching, and is typically the one you want to leave it on.
+
+Terrain Matching will have your structure adjust its shape to fit the terrain, used for things like paths in minecraft villages.
+
+**element_type**
+Keep it as is.
+
+### Jigsaw Structures
+
 
 ## Biome
 
