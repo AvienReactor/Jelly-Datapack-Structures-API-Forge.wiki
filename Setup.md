@@ -86,7 +86,7 @@ A few things to go over with this script above, the "type" section is custom beh
 | ------ |
 | nether |
 
-This list will expand as support for other dimensions and mods does.
+This list will expand as we add support for other dimensions and mods.
 
 **Start Pool and Biomes**
 
