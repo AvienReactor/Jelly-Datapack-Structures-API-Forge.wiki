@@ -137,7 +137,7 @@ This region is a 'fallback' in case the structure happens to fail, however this 
 This section refers to your physical .nbt file and you should put your structure name here while keeping the 'strucmod:' prefix.
 
 **processors**
-This is a section if you want to randomize blocks through code, this will be explained in a later section.
+This is a section if you want to randomize blocks through code, this will be explained in a later section and is completely optional.
 
 **projection**
 This section refers to the behavior of how the structure will spawn, there are only two options which are "rigid" or "terrain_matching".
@@ -209,13 +209,78 @@ For every building piece that your jigsaw will then begin randomly spawning, you
 }
 ```
 
-In this section you will see the "name" region now calls for its own script again, I reccomend you seperate both scripts with 'core' and 'pool' at the end of their names since each one calls on themselves in their own "name" regions respectively.
+In this section you will see the "name" region now calls for its own script again, I reccomend you separate both scripts with 'core' and 'pool' at the end of their names since each one calls on themselves in their own "name" regions respectively.
 
 The "elements" region handles every single new .nbt of your jigsaw structure you have saved, for each new part you will need to make a new section and make sure that each part has its own unique "location" which is the name of your .nbt jigsaw part (you should have been doing this if you were saving unique jigsaw structure parts in game already).
 
-You can assign each element of each structure their own spawn chance weight, and any processors that determine the makeup of block creation (leave empty or if you want to use this, again refer to later section on processors).
+You can assign each element of each structure their own spawn chance weight, and any optional processors that determine the makeup of block creation (leave empty or if you want to use this, again refer to later section on processors).
 
 When the structure is generated with the core file, the mod will call upon the pool file to randomly generate your structure based on all available elements, and how many rooms (size) were set in the core file.
+
+## Processors (Optional)
+
+This section shall explain how to utilize processors to randomize block placement within your custom structures for both single and jigsaw configurations.
+
+First create a new folder in strucmod/worldgen called processor_list
+
+![image](https://github.com/AvienReactor/Forge-1.18.2/assets/40374852/83047b42-664d-4695-8ea0-6dd22b8bcae1)
+
+Within that new folder, create a new .json script with any name of your choosing:
+
+```
+{
+  "processors": [
+    {
+      "processor_type": "minecraft:rule",
+      "rules": [
+        {
+          // The block you want to change, replace block section
+          "input_predicate": {
+            "block": "minecraft:stone_bricks",
+            // chance of the block being replaced
+            "probability": 0.5,
+            "predicate_type": "minecraft:random_block_match"
+          },
+          "location_predicate": {
+            "predicate_type": "minecraft:always_true"
+          },
+          // The block that is actually chosen to replace the block previously selected, replace name section
+          "output_state": {
+            "Name": "minecraft:infested_stone_bricks"
+          }
+        },
+        // Second example with a block with block properties
+        {
+          "input_predicate": {
+            "block": "minecraft:cobbled_deepslate",
+            "probability": 0.1,
+            "predicate_type": "minecraft:random_block_match"
+          },
+          "location_predicate": {
+            "predicate_type": "minecraft:always_true"
+          },
+            // If an output_state block has properties, you must define ALL properties of the block!
+          "output_state": {
+            "Name": "minecraft:deepslate_redstone_ore",
+            "Properties": {
+              "lit": false
+            }
+          }
+        }
+      ]
+    }
+  ]
+}
+```
+
+A few things to note with this example:
+* A Probability of 1 is 100% chance.
+* If probability is 0 well, that's self explanatory.
+
+Additional values like "lit" only need to exist if the block state requires it.
+
+You should really only have to mess with the output and input names for the blocks and the probability.
+
 
 ## Biome
 
@@ -248,7 +313,7 @@ You can add biomes here for your structure, for modded biomes make sure to add t
 Note: For this script, if the mod does not have support for a specific dimension mod, adding the biome will not make it spawn in the dimension as it still obviously requires the dimension support.
 
 
-## Additions
+## Additions (Optional)
 
 **What are Additions?**
 Additions are an optional file with this mod that allows you to further modify the structure generator's parameters. It is not required for the mod to generate your structure.
