@@ -375,7 +375,7 @@ You can add biomes here for your structure, for modded biomes make sure to add t
 Note: For this script, if the mod does not have support for a specific dimension mod, adding the biome will not make it spawn in the dimension as it still obviously requires the dimension support.
 
 
-## Additions (Optional)
+## Additions (Optional) (**WARNING: BROKEN IN v1.0.1, please updated to the latest version for a fix!!**)
 
 **What are Additions?**
 
