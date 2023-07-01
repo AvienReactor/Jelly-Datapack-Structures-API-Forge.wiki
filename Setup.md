@@ -56,6 +56,7 @@ This part is simple, for Single Structures (single .nbt files) place them in the
 
 # Creating the .json Files
 
+A word before you begin, make sure when naming folders or .json files to refrain from adding spaces or special characters. Underscores are allowed. (examples: myjsonscript.json & my_json_script.json are valid examples).
 
 ## Configured Structure Feature
 
