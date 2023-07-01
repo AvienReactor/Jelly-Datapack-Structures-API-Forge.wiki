@@ -324,24 +324,13 @@ You will want to create a new .json file named: st_yourstructurename
   }
 }
 ```
-
-**structure**
-
-You will want this section to reference your configured structure feature file.
-
-**salt**
-
-This is a unique seed for your structure, you do not want it to be the same as any other structure and you definitely do not want it to go above the 32-bit integer limit. (2,147,483,647) Count your numbers!
-
-**spacing and separation**
-
-Spacing: Roughly the average distance between chunks between the same structures.
-
-Separation: Minimum distance in chunks for the structure to spawn. Must always be smaller than Spacing.
-
-**type**
-
-Handles how generation is handled for placing objects, do not change this as this is really the only valid option.
+| Parameter | Description |
+| ------ | ------ |
+| structure | You will want this section to reference your configured structure feature file. |
+| salt | This is a unique seed for your structure, you do not want it to be the same as any other structure and you definitely do not want it to go above the 32-bit integer limit. (2,147,483,647) Count your numbers! |
+| spacing | Roughly the average distance between chunks between the same structures. |
+| seperation | Minimum distance in chunks for the structure to spawn. Must always be smaller than Spacing. |
+| type | Handles how generation is handled for placing objects, do not change this as this is really the only valid option. |
 
 ## Biome
 
@@ -364,14 +353,10 @@ Create a new .json file for your structure named: b_yourstructurename.json
   ]
 }
 ```
-
-**Replace**
-
-Leave it as false.
-
-**Values**
-
-You can add biomes here for your structure, for modded biomes make sure to add the mod prefix (eg: undergarden: for the undergarden mod).
+| Parameter | Description |
+| ------ | ------ | 
+| replace | Leave as False |
+| values | You can add biomes here for your structure, for modded biomes make sure to add the mod prefix (eg: undergarden: for the undergarden mod). | 
 
 Note: For this script, if the mod does not have support for a specific dimension mod, adding the biome will not make it spawn in the dimension as it still obviously requires the dimension support.
 
