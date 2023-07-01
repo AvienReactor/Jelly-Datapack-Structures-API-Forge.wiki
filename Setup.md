@@ -89,7 +89,7 @@ A few things to go over with this script above, the "type" section is what handl
 
 | Parameter | Description |
 | ------ | ------ |
-| start_pool | The start_pool section is handled by the temple pool. |
+| start_pool | The start_pool section is handled by the temple pool. **NOTE: If you are using a Jigsaw setup detailed further in this guide, you must rename the start pool to be identical to your template_pool jigsaw folder path name!**|
 | biomes | Biomes is handled by the biomes section. |
 | size | This section refers to how many parts/rooms of a Jigsaw structure can spawn away from its starting piece, if you are just generating a single structure, leave this as 1. |
 | adapt_noise | This is a simple boolean that if set to true, will try to naturally create terrain around your structure, if you have a floating structure and dont want extra terrain, set this to false. |
