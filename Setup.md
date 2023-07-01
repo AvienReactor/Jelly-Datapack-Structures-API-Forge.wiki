@@ -378,8 +378,6 @@ Note: For this script, if the mod does not have support for a specific dimension
 
 ## Additions (Optional) 
 
-**BROKEN IN VERSION 1.0.1, UPDATE TO 1.0.2 TO UTILIZE ADDITIONS**
-
 **What are Additions?**
 
 Additions are an optional file with this mod that allows you to further modify the structure generator's parameters. It is not required for the mod to generate your structure.
