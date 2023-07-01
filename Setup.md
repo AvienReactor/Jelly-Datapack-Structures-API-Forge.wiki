@@ -332,11 +332,11 @@ Create a new .json file for your structure named: b_yourstructurename.json
 | values | You can add biomes here for your structure, for modded biomes make sure to add the mod prefix (eg: undergarden: for the undergarden mod). | 
 
 
-## Additions (Optional) 
+## Additions
 
 **What are Additions?**
 
-Additions are an optional file with this mod that allows you to further modify the structure generator's parameters. It is not required for the mod to generate your structure.
+Additions allows you to further modify the structure generator's parameters. It is not required for the mod to generate your structure however it is strongly recommended as it gives you the ability to fine tune certain features.
 
 Within the 'jellystructures' folder, create a new folder called 'additions'
 
