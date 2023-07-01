@@ -338,7 +338,7 @@ Handles how generation is handled for placing objects, do not change this as thi
 
 ## Biome
 
-Create a new folder within the biome folder called has_struture
+Create a new folder within the biome folder called has_structure.
 
 This folder will handle tagging what biomes you want your structure to spawn in.
 
