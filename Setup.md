@@ -85,6 +85,7 @@ A few things to go over with this script above, the "type" section is custom beh
 | Structure Types |
 | ------ |
 | nether |
+| undergarden |
 
 This list will expand as we add support for other dimensions and mods.
 
@@ -375,7 +376,9 @@ You can add biomes here for your structure, for modded biomes make sure to add t
 Note: For this script, if the mod does not have support for a specific dimension mod, adding the biome will not make it spawn in the dimension as it still obviously requires the dimension support.
 
 
-## Additions (Optional) (**WARNING: BROKEN IN v1.0.1, please updated to the latest version for a fix!!**)
+## Additions (Optional) 
+
+**BROKEN IN VERSION 1.0.1, UPDATE TO 1.0.2 TO UTILIZE ADDITIONS**
 
 **What are Additions?**
 
