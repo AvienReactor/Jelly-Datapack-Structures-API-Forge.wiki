@@ -24,6 +24,8 @@ Note: You can fine tune the borders of your structures with the Structure Void B
 
 Once you have saved your structure, its .nbt file will appear in your world save located with the path of **saves/worldname/generated/customstructures/structures/**. Keep this folder open as you will need it for the next part.
 
+![image](https://github.com/AvienReactor/Forge-1.18.2/assets/40374852/c4d36f71-ed00-4614-bc9f-122ef9c8038b)
+
 # Setting up KubeJS' Data Folder
 
 Once you've installed the mod, KubeJS will install as a dependency. We will be using the '**Data**' folder of Kubejs as it behaves identical to a datapack.
