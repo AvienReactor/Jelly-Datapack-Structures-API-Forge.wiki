@@ -139,37 +139,15 @@ Create a new .json file labeled: tp_yourstructurename
   ]
 }
 ```
+| Parameter | Description |
 | ------ | ------ |
-| ------ | ------ |
-| ------ | ------ |
-| ------ | ------ |
-**name**
+| name | This section is the name of the file itself, and is required to be the same name as the .json file itself or it will not work. |
+| fallback | This region is a 'fallback' in case the structure happens to fail, however this should be left untouched as the mod handles this differently. |
+| location | This section refers to your physical .nbt file and you should put your structure name here while keeping the 'jellystructures:' prefix. |
+| processors | This is a section if you want to randomize blocks through code, this will be explained in a later section and is completely optional. |
+| projection | This section refers to the behavior of how the structure will spawn, there are only two options which are "rigid" or "terrain_matching". Rigid will have your structure spawn regardless of terrain matching, and is typically the one you want to leave it on. Terrain Matching will have your structure adjust its shape to fit the terrain, used for things like paths in minecraft villages.|
+| element_type | Keep it as is. |
 
-This section is the name of the file itself, and is required to be the same name as the .json file itself or it will not work.
-
-**fallback**
-
-This region is a 'fallback' in case the structure happens to fail, however this should be left untouched as the mod handles this differently.
-
-**location**
-
-This section refers to your physical .nbt file and you should put your structure name here while keeping the 'jellystructures:' prefix.
-
-**processors**
-
-This is a section if you want to randomize blocks through code, this will be explained in a later section and is completely optional.
-
-**projection**
-
-This section refers to the behavior of how the structure will spawn, there are only two options which are "rigid" or "terrain_matching".
-
-Rigid will have your structure spawn regardless of terrain matching, and is typically the one you want to leave it on.
-
-Terrain Matching will have your structure adjust its shape to fit the terrain, used for things like paths in minecraft villages.
-
-**element_type**
-
-Keep it as is.
 
 ### Jigsaw Structures
 If you only plan on generating single piece structures, you can skip this section entirely.
