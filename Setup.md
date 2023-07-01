@@ -166,6 +166,8 @@ Example of the first structure script, that is the 'starting room' of the jigsaw
 
 You'll see the major difference is that the "name" region extends to the jigsaw folder then into itself.
 
+**NOTE: If you are using a Jigsaw you MUST rename the start pool in your configured_structure_feature (cs_) json to be identical to your template_pool jigsaw folder path "name"!**
+
 The "location" section in this version of the script must reference the starting .nbt piece of the jigsaw structure.
 
 For every building piece that your jigsaw will then begin randomly spawning, you will need a second .json file within the jigsaw folder like this:
