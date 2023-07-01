@@ -14,7 +14,7 @@ Below is a list of Dimensions that are currently supported or in development wit
 
 | Dimension | Mod | State |
 | ------ | ------ | ------ |
-| Overworld | Vanilla | Supported |
-| Nether | Vanilla | Supported |
+| Overworld | Vanilla | In Progress |
+| Nether | Vanilla | In Progress |
 | End | Vanilla | In Progress |
 | Undergarden | The Undergarden | Supported |
