@@ -22,7 +22,7 @@ Once you have the names set for both and have detected the structure, you can no
 
 Note: You can fine tune the borders of your structures with the Structure Void Block. If you want to mass edit add these I suggest a mod such as WorldEdit. If you want a more in depth explanation of Minecraft's Structure blocks, here is a great [Tutorial by AvidMc on Youtube.](https://www.youtube.com/watch?v=6j79r3i2PUo)
 
-Once you have saved your structure, its .nbt file will appear in your world save located with the path of **saves/worldname/generated/customstructures/structures/**. Keep this folder open as you will need it for the next part.
+Once you have saved your structure, its .nbt file will appear in your world save located with the path of **saves/worldname/generated/customstructures/structures/** Keep this folder open as you will need it for the next part.
 
 ![image](https://github.com/AvienReactor/Forge-1.18.2/assets/40374852/c4d36f71-ed00-4614-bc9f-122ef9c8038b)
 
@@ -104,7 +104,7 @@ Example below shows a jigsaw folder, that would contain the json files for your 
 
 ![image](https://github.com/AvienReactor/Forge-1.18.2/assets/40374852/8ab7917a-30c4-4ee5-9a39-bc128e3ee0ff)
 
-If you are creating a folder for a Jigsaw structure, do not add any of the .json file function names (eg: tp_)
+If you are creating a folder for a Jigsaw structure, do not add any of the .json file function names (eg: tp_), spaces, or special characters. Underscores between words are okay.
 
 **HARD REQUIREMENTS**
 
