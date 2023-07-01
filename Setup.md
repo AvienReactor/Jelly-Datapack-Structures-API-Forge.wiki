@@ -80,8 +80,7 @@ Open up the new .json file and replace any pre existing code with:
 }
 ```
 
-A few things to go over with this script above, the "type" section is custom behaviors that handle structure generation, you must change this to the correct generation type for the dimension of your choosing. The available generation types are listed below. Only replace the name after 'jellystructures:'.
-
+A few things to go over with this script above, the "type" section is custom behaviors that handle structure generation, you must change this to the correct generation type for the dimension of your choosing. The available generation types are listed below.
 | Dimension Generation Types | Extra Notes |
 | ------ | ------ |
 | minecraft:village | Vanilla generation type, will only place structures on the surface of the overworld. Using this one is not supported by our mod's additional functionality! | 
@@ -89,8 +88,6 @@ A few things to go over with this script above, the "type" section is custom beh
 | jellystructures:undergarden |
 
 This list will expand as we add support for other dimensions and mods.
-
-If you want surface generation for the overworld (or any dimension that has no roof) that isn't in the sky, or in caves, use the games default 'minecraft:village' type, replacing 'jellystructures:dimension' entirely.
 
 | Parameter | Description |
 | ------ | ------ |
