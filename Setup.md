@@ -420,6 +420,10 @@ Note: You can alternatively create a .json file by creating a new text file and 
 | min_y |
 | max_y |
 
+**"min_y" and "max_y"**
+
+These handle the amount of allowed space for structure generation to pick a spawning point randomly on the Y axis before performing any checks or changes, min_y cannot go above max_y, and both should never be 0.
+
 Further Additional Options will be available as development continues.
 
 # Final Steps
