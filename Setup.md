@@ -70,7 +70,7 @@ Note: You can alternatively create a .json file by creating a new text file and 
 
 Open up the new .json file and replace any pre existing code with:
 
-```
+```json
 {
   "type": "jellystructures:universal",
   "config": {
@@ -115,7 +115,7 @@ It is not initially required to start this .json file with tp_ HOWEVER, if you e
 ### For Single Structures
 Create a new .json file labeled: tp_yourstructurename
 
-```
+```json
 {
   "name": "jellystructures:tp_yourstructurename",
   "fallback": "minecraft:empty",
@@ -151,7 +151,7 @@ First, create the .json script identical to the single structure format, however
 
 Example of the first structure script, that is the 'starting room' of the jigsaw:
 
-```
+```json
 {
   "name": "jellystructures:jigsawfoldername/yourjigsawstructurecore",
   "fallback": "minecraft:empty",
@@ -177,7 +177,7 @@ The "location" section in this version of the script must reference the starting
 
 For every building piece that your jigsaw will then begin randomly spawning, you will need a second .json file within the jigsaw folder like this:
 
-```
+```json
 {
   "name": "jellystructures:jigsawfoldername/yourjigsawstructurepool",
   "fallback": "minecraft:empty",
@@ -222,7 +222,7 @@ First create a new folder in jellystructures/worldgen called processor_list
 
 Within that new folder, create a new .json script with any name of your choosing:
 
-```
+```json
 {
   "processors": [
     {
@@ -284,7 +284,7 @@ All .json files in this folder will have st_ in the beginning of their name. Whi
 
 You will want to create a new .json file named: st_yourstructurename
 
-```
+```json
 {
   "structures": [
     {
@@ -320,7 +320,7 @@ All .json files in this folder will have b_ in the beginning of their name. Whil
 
 Create a new .json file for your structure named: b_yourstructurename.json
 
-```
+```json
 {
   "replace": false,
 
@@ -355,7 +355,7 @@ After creating the folder with the valid name of your choosing, you will want to
 
 Open up the new .json file and replace any pre existing code with:
 
-```
+```json
 {
    "min_y": 0,
    "max_y": 100
