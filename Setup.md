@@ -204,7 +204,7 @@ For every building piece that your jigsaw will then begin randomly spawning, you
 }
 ```
 
-In this section you will see the "name" region now calls for its own script again, I reccomend you separate both scripts with 'core' and 'pool' at the end of their names since each one calls on themselves in their own "name" regions respectively.
+In this section you will see the "name" region now calls for its own script again, I recommend you separate both scripts with 'core' and 'pool' at the end of their names since each one calls on themselves in their own "name" regions respectively.
 
 The "elements" region handles every single new .nbt of your jigsaw structure you have saved, for each new part you will need to make a new section and make sure that each part has its own unique "location" which is the name of your .nbt jigsaw part (you should have been doing this if you were saving unique jigsaw structure parts in game already).
 
