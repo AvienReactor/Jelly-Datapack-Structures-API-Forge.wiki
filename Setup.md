@@ -214,7 +214,7 @@ When the structure is generated with the core file, the mod will call upon the p
 
 ## Processors (Optional)
 
-This section shall explain how to utilize processors to randomize block placement within your custom structures for both single and jigsaw configurations. Processors are not required for your script to function.
+This section shall explain how to utilize processors to randomize block placement within your custom structures for both single and jigsaw configurations. Processors are not required for your structure to generate.
 
 First create a new folder in jellystructures/worldgen called processor_list
 
