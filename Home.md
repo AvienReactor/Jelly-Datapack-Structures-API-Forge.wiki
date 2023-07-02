@@ -4,4 +4,4 @@ This wiki will provide a simple and straightforward step-by-step process to addi
 
 This is similar to the normal way you would create a vanilla structure data pack, as that was our goal. If you are unfamiliar with this process do not worry, this guide will cover that.
 
-**This Wiki will be updated and reviewed every update.** I (Jejukon) try my best to allow for seamless updating (without requiring changes to your already working project).  If this is not the case you can find out on the **Compatibility([[Compatibility]])** page.
+**This Wiki will be updated and reviewed every update.** I (Jejukon) try my best to allow for seamless updating (without requiring changes to your already working project).  If this is not the case you can find out on the **[[Compatibility]]** page.
