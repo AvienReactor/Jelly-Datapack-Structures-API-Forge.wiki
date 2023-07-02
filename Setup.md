@@ -109,7 +109,7 @@ If you are creating a folder for a Jigsaw structure, do not add any of the .json
 
 **HARD REQUIREMENTS**
 
-It is not initially required to start this .json file with tp_ HOWEVER, if you end up also making use of the Addition system, then you MUST put tp_ before the file name. You really should be doing this anyways, its a good habit of organization.
+Due to how the Additions and the Template Pool talk to each other, You MUST put tp_ before the file name. You really should be doing this anyways, its a good habit of organization.
 
 
 ### For Single Structures
