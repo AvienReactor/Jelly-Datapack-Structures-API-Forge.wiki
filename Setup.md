@@ -109,7 +109,7 @@ If you are creating a folder for a Jigsaw structure, do not add any of the .json
 
 **HARD REQUIREMENTS**
 
-Due to how the Additions and the Template Pool talk to each other, You MUST put tp_ before the file name. You really should be doing this anyways, its a good habit of organization.
+It is not initially required to start this .json file with tp_ HOWEVER, if you end up also making use of the Addition system, then you MUST put tp_ before the file name. You really should be doing this anyways, its a good habit of organization.
 
 
 ### For Single Structures
@@ -367,9 +367,12 @@ You can then modify these values as you wish and save.
 ### Additional Parameters and what they do
 
 | Parameter Name | Description |
-| ------ | ------ |
+| -- | -- |
 | min_y | Minimum value for the structure to randomly generate at. |
 | max_y | Maximum value for the structure to randomly generate at. |
+| debug_mode | read log |
+| gen_mode | cave_gen, sky_gen, exact_gen |
+| exact_y | for exact gen_mode only |
 
 Further Additional Options will be available as development continues.
 
