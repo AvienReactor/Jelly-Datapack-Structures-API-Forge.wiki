@@ -361,7 +361,7 @@ Open up the new .json file and replace any pre existing code with:
    "max_y": 100,
    "debug_mode": false,
    "gen_mode": "cave_gen",
-   "exact_y": false
+   "exact_y": 0
 }
 ```
 
@@ -375,7 +375,7 @@ You can then modify these values as you wish and save.
 | max_y | Integer Value |Maximum value for the structure to randomly generate at. |
 | debug_mode | true, False | Enables the logging of generation processes in the console, you should enable this if you are running into issues. |
 | gen_mode | cave_gen, sky_gen, exact_gen | The generation "mode" that will dictate the behavior of how your structure will generate, cave_gen is for roofed dimensions/underground, sky_gen is for exclusively spawning structures in the air avoiding terrain, and exact_gen will be a hard spawn at the exact value it is given, requires exact_y. |
-| exact_y | true, false | Required if you want to use exact_gen mode. Otherwise leave false. |
+| exact_y | Integer Value | Required if you want to use exact_gen mode. Will not be used if exact_gen is not the selected generation mode. |
 
 Further Additional Options will be available as development continues.
 
