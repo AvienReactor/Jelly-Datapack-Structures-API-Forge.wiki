@@ -360,7 +360,7 @@ Open up the new .json file and replace any pre existing code with:
    "min_y": 0,
    "max_y": 100,
    "debug_mode": false,
-   "gen_mode": cave_gen,
+   "gen_mode": "cave_gen",
    "exact_y": false
 }
 ```
