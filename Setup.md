@@ -373,7 +373,7 @@ You can then modify these values as you wish and save.
 | --- | --- | --- |
 | min_y | Integer Value |Minimum value for the structure to randomly generate at. |
 | max_y | Integer Value |Maximum value for the structure to randomly generate at. |
-| Coming in v1.1.2 |
+| Coming in v1.1.2 | v v v |
 | debug_mode | true, false | Enables the logging of generation processes in the console, you should enable this if you are running into issues. |
 | gen_mode | cave_gen, sky_gen, exact_gen | The generation "mode" that will dictate the behavior of how your structure will generate, cave_gen is for roofed dimensions/underground, sky_gen is for exclusively spawning structures in the air avoiding terrain, and exact_gen will be a hard spawn at the exact value it is given, requires exact_y. |
 | exact_y | Integer Value | Required if you want to use exact_gen mode. Will not be used if exact_gen is not the selected generation mode. |
