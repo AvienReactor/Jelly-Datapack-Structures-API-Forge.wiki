@@ -371,7 +371,7 @@ You can then modify these values as you wish and save.
 
 | Generation Type ("gen_mode") | Description |
 | --- | --- |
-| cave_gen | Mainly 'roofed' dimensions or caves, generates structures on the surface of floors underground. |
+| cave_gen | Mainly for 'roofed' dimensions or caves, generates structures on the surface of floors underground. |
 | sky_gen | Generates structures in the air/sky with an attempt to avoid terrain. |
 | exact_gen | Generates structures on a non-random exact Y value, uses exact_y. |
 | roof_gen (available in beta v1.1.2b) | Generates structures on the ceiling of caves/roofed dimensions. |
