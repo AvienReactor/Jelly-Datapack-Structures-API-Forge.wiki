@@ -384,6 +384,7 @@ You can then modify these values as you wish and save.
 | max_y | Integer Value |Maximum value for the structure to randomly generate at. |
 | debug_mode | true, false | Enables the logging of generation processes in the console, you should enable this if you are running into issues. |
 | exact_y | Integer Value | Required if you want to use exact_gen mode. Will not be used if exact_gen is not the selected generation mode. |
+| offset (available in beta v1.1.2b) | Integer Value | Sets the placement of the structure down by x amount. Only used by roof_gen at this moment. |
 
 Further Additional Options will be available as development continues.
 
