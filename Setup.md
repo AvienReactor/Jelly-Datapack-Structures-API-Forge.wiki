@@ -367,6 +367,15 @@ Open up the new .json file and replace any pre existing code with:
 
 You can then modify these values as you wish and save.
 
+"gen_mode" is the value that will tell the mod how you want your structure to generate, the available types are found below.
+
+| Generation Type ("gen_mode") | Description |
+| --- | --- |
+| cave_gen | Mainly 'roofed' dimensions or caves, generates structures on the surface of floors underground. |
+| sky_gen | Generates structures in the air/sky with an attempt to avoid terrain. |
+| exact_gen | Generates structures on a non-random exact Y value, uses exact_y. |
+| roof_gen (available in beta v1.1.2b) | Generates structures on the ceiling of caves/roofed dimensions. |
+
 ### Additional Parameters and what they do
 
 | Parameter Name | Accepted Variables | Description |
@@ -374,7 +383,6 @@ You can then modify these values as you wish and save.
 | min_y | Integer Value |Minimum value for the structure to randomly generate at. |
 | max_y | Integer Value |Maximum value for the structure to randomly generate at. |
 | debug_mode | true, false | Enables the logging of generation processes in the console, you should enable this if you are running into issues. |
-| gen_mode | cave_gen, sky_gen, exact_gen | The generation "mode" that will dictate the behavior of how your structure will generate, cave_gen is for roofed dimensions/underground, sky_gen is for exclusively spawning structures in the air avoiding terrain, and exact_gen will be a hard spawn at the exact value it is given, requires exact_y. |
 | exact_y | Integer Value | Required if you want to use exact_gen mode. Will not be used if exact_gen is not the selected generation mode. |
 
 Further Additional Options will be available as development continues.
