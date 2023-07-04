@@ -341,7 +341,7 @@ Create a new .json file for your structure named: b_yourstructurename.json
 
 **What are Additions?**
 
-Additions allows you to further modify the structure generator's parameters to your liking, this file is supposed to support backwards compatibility of previous versions if you were missing some of the newly added parameters but currently that is not working. Make sure your additions file is up to date. (This is fixed in a future update)
+Additions allows you to further modify the structure generator's parameters to your liking, this file is supposed to support backwards compatibility of previous versions if you were missing some of the newly added parameters but currently that is not working. Make sure your additions file is up to date and contains all parameters listed on this page. (This is fixed in a future update)
 
 Within the 'jellystructures' folder, create a new folder called 'additions'
 
