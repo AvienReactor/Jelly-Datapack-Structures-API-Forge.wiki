@@ -369,7 +369,7 @@ You can then modify these values as you wish and save.
 
 "gen_mode" is the value that will tell the mod how you want your structure to generate, the available types are found below.
 
-| Generation Type ("gen_mode") | Description |
+| Generation Type | Description |
 | --- | --- |
 | cave_gen | Mainly for 'roofed' dimensions or caves, generates structures on the surface of floors underground. |
 | sky_gen | Generates structures in the air/sky with an attempt to avoid terrain. |
