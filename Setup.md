@@ -32,7 +32,7 @@ Once you've installed the mod, KubeJS will install as a dependency. We will be u
 
 Open your modpack's instance folder and locate the folder called 'kubejs', within that will be many others, including one labeled 'data'.
 
-![image of data folder](https://cdn.discordapp.com/attachments/1124464895174389893/1124464968239165570/image.png)
+![image of data folder](https://github.com/AvienReactor/Jelly-Datapack-Structures-API-Forge/assets/40374852/fcba0976-7438-4ef6-b952-d50ef31862ea)
 
 This folder behaves identical to if you were setting up a data pack the vanilla way, but skips a few steps automatically for you.
 
